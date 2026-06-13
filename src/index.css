@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --font-vazir: "Vazirmatn", sans-serif;
+  
+  /* Primary */
+  --color-brand-primary: #E5643E; /* Burnt Orange */
+  --color-brand-primary-dark: #C84726; /* Brick Orange */
+  --color-brand-primary-light: #F2997A; /* Soft Peach */
+  
+  /* Secondary */
+  --color-brand-secondary: #1C7B94; /* Deep Teal */
+  --color-brand-secondary-dark: #135F73; /* Dark Teal */
+  
+  /* Accent */
+  --color-brand-accent: #F2C94C; /* Soft Gold */
+  
+  /* Neutral */
+  --color-text-main: #2C2420;
+  --color-text-muted: #7A6E65;
+  --color-bg-main: #FDF8F2;
+  --color-bg-card: #FFFFFF;
+  --color-border: #E2DCD5;
+  
+  /* Status */
+  --color-status-success: #47C47F;
+  --color-status-error: #D9534F;
+  --color-status-warning: #F0AD4E;
+  --color-status-info: #5BC0DE;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+}
